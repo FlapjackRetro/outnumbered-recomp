@@ -1,0 +1,25 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Super Solvers: OutNumbered!",
+  "wikidata": "Q7111404",
+  "system": "PC (DOS)",
+  "type": "recomp",
+  "original": {
+    "region": "USA",
+    "revision": "1.02",
+    "sha1": "9031e2e58683ebf74a0ea7f8b7c8ea043e9d2a99"
+  },
+  "project": "outnumbered-recomp",
+  "status": "playable",
+  "targets": ["Windows", "Linux"],
+  "toolchain": "Pcrecomp",
+  "approach": "Static recompilation of the 16-bit DOS x86 binary to C, linked against a DOS/BIOS/EGA/sound runtime on SDL2",
+  "maintainers": [
+    { "name": "FlapjackRetro", "link": "https://github.com/FlapjackRetro" }
+  ],
+  "help": [
+    "Verify the remaining puzzle modules",
+    "AdLib sound support"
+  ],
+  "notes": "The Learning Company's 1990 DOS game SSO.EXE (v1.02) lifted to native C with pcrecomp. Runs without DOSBox; Tandy and PC speaker sound."
+}
